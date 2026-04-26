@@ -1,0 +1,21 @@
+{
+  "vocabulary": [
+    {
+      "word": "Hello",
+      "meaning": "Namaste",
+      "pronounce": "Hello"
+    },
+    {
+      "word": "Water",
+      "meaning": "Paani",
+      "pronounce": "Water"
+    }
+  ],
+  "grammar": [
+    {
+      "word": "I am",
+      "meaning": "Main hoon",
+      "pronounce": "I am"
+    }
+  ]
+}
